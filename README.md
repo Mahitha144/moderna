@@ -3,7 +3,7 @@
 This is my project for the WISER Summer Program 2026, working on Moderna's
 challenge: using quantum computing to predict how a short piece of RNA folds.
 
-## Why this problem interested me
+##Project Motivation
 
 RNA is basically a string of four letters (A, U, C, G), but it doesn't stay a
 flat string — it folds up because some letters pair with others, and that
