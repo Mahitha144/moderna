@@ -1,4 +1,0 @@
-pennylane>=0.35
-ViennaRNA>=2.6
-numpy>=1.24
-pandas>=2.0
