@@ -84,5 +84,4 @@ report, along with why I don't think a bigger computer would change that by
 much.
 
 ## Author
-
-Mahitha Kandukuri
+Kandukuri Mahitha
